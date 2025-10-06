@@ -1,0 +1,39 @@
+html {
+    font-family: Helvetica;
+    background-color: #991010;
+}
+
+
+@keyframes scrollDeformCenter {
+    50% {
+        
+    }
+}
+
+#coverContainer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0px;
+    bottom: 0px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+    display: flex;
+    flex-direction: row;
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    white-space: nowrap;
+    
+    perspective: 2000px;
+    transform-style: preserve-3d;
+}
+
+.albumVideo {
+    aspect-ratio: 3 / 3;
+    height: 100%;
+    background-size: cover;
+    scroll-snap-align: center;
+
+    transform: rotateY(-45deg);
+}
